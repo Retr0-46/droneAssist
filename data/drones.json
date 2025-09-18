@@ -1,0 +1,56 @@
+[
+  {
+    "name": "DJI Mavic 3",
+    "description": "Профессиональный дрон с камерой Hasselblad",
+    "imageUrl": "https://via.placeholder.com/400x300/4A90E2/FFFFFF?text=DJI+Mavic+3",
+    "maxSpeed": 72.0,
+    "flightTime": 46,
+    "maxPayload": 2.0,
+    "category": "Профессиональный"
+  },
+  {
+    "name": "Parrot Anafi",
+    "description": "Компактный дрон для путешествий Компактный дрон для путешествий Компактный дрон для путешествий Компактный дрон для путешествий",
+    "imageUrl": "https://via.placeholder.com/400x300/50C878/FFFFFF?text=Parrot+Anafi",
+    "maxSpeed": 55.0,
+    "flightTime": 25,
+    "maxPayload": 0.5,
+    "category": "Любительский"
+  },
+  {
+    "name": "Autel EVO II",
+    "description": "Дрон с 8K камерой и длительным полетом",
+    "imageUrl": "https://via.placeholder.com/400x300/FF6B35/FFFFFF?text=Autel+EVO+II",
+    "maxSpeed": 65.0,
+    "flightTime": 40,
+    "maxPayload": 1.2,
+    "category": "Профессиональный"
+  },
+  {
+    "name": "Skydio 2",
+    "description": "Автономный дрон с AI-слежением",
+    "imageUrl": "https://via.placeholder.com/400x300/9B59B6/FFFFFF?text=Skydio+2",
+    "maxSpeed": 58.0,
+    "flightTime": 23,
+    "maxPayload": 0.8,
+    "category": "Автономный"
+  },
+  {
+    "name": "DJI Mini 3 Pro",
+    "description": "Легкий дрон с 4K камерой",
+    "imageUrl": "https://via.placeholder.com/400x300/3498DB/FFFFFF?text=DJI+Mini+3+Pro",
+    "maxSpeed": 57.0,
+    "flightTime": 34,
+    "maxPayload": 0.3,
+    "category": "Любительский"
+  },
+  {
+    "name": "Yuneec Typhoon H",
+    "description": "Гексакоптер с 4K камерой",
+    "imageUrl": "https://via.placeholder.com/400x300/E74C3C/FFFFFF?text=Yuneec+Typhoon+H",
+    "maxSpeed": 70.0,
+    "flightTime": 25,
+    "maxPayload": 1.5,
+    "category": "Профессиональный"
+  }
+] 

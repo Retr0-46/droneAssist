@@ -1,0 +1,10 @@
+0 Camera
+1 Frame
+2 Engine
+3 Flight Controller
+4 Battery
+5 Video transmitter
+6 TBS transmitter
+7 Propeller
+8 Video antenna
+9 nothing 
